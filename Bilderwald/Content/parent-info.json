@@ -1,0 +1,38 @@
+{
+  "organization": {
+    "name": {
+      "de": "Bilderwald",
+      "en": "Bilderwald"
+    },
+    "about": {
+      "de": "Bilderwald ist von Eltern entwickelt, die ihren Kindern nicht nur Zootiere oder Fantasiewelten zeigen wollten, sondern die Tiere, die direkt vor unserer Haustür leben: im Wald, auf der Wiese, im Garten.\n\nDeshalb gibt es in Bilderwald echte Fotos heimischer Tiere und kurze, ruhige Spiele. Keine Punkte, kein Zeitdruck, keine Werbung und keine Datensammlung. Nach dem Spielen sollen Kinder Lust bekommen, rauszugehen und die Tiere draußen wiederzuentdecken.\n\nÜber Rückmeldungen, Ideen und Hinweise auf Fehler freuen wir uns.",
+      "en": "Bilderwald was made by parents who wanted to show their children more than zoo animals or fantasy worlds: the animals that live right on our doorstep, in the forest, in the meadow, in the garden.\n\nThat is why Bilderwald has real photos of native animals and short, calm games. No points, no time pressure, no ads and no data collection. After playing, children should feel like going outside and spotting the animals for real.\n\nWe are happy to hear your feedback, ideas and bug reports."
+    },
+    "contact": "Jona Hölderle",
+    "email": "bilderwald@pluralog.de"
+  },
+  "imprint": {
+    "de": "Angaben gemäß § 5 DDG\n\nJona Hölderle\nWolterstr. 18\n15366 Neuenhagen bei Berlin\nDeutschland\n\nE-Mail: bilderwald@pluralog.de",
+    "en": "Information according to § 5 DDG (German Digital Services Act)\n\nJona Hölderle\nWolterstr. 18\n15366 Neuenhagen bei Berlin\nGermany\n\nEmail: bilderwald@pluralog.de"
+  },
+  "privacy": {
+    "de": "Bilderwald erfasst keine Daten.\n\n• Es gibt kein Konto und keine Anmeldung.\n• Die App stellt keine Verbindung ins Internet her. Alle Bilder und Töne sind Teil der App.\n• Es gibt keine Werbung, keine Analyse-Dienste und keine Software von Dritten.\n• Einstellungen, Spielstufen und Spielzeit bleiben nur auf diesem Gerät.\n• Absturzberichte bekommen wir nur, wenn du das Teilen mit App-Entwicklern in den iOS-Einstellungen erlaubt hast. Apple anonymisiert sie vorher.\n\nVerantwortlich: Jona Hölderle, Wolterstr. 18, 15366 Neuenhagen bei Berlin, Deutschland\nFragen zum Datenschutz: bilderwald@pluralog.de",
+    "en": "Bilderwald does not collect any data.\n\n• There is no account and no sign-in.\n• The app never connects to the internet. All pictures and sounds are part of the app.\n• There are no ads, no analytics services and no third-party software.\n• Settings, game levels and play time stay on this device only.\n• We receive crash reports only if you allow sharing with app developers in the iOS settings. Apple anonymises them first.\n\nResponsible: Jona Hölderle, Wolterstr. 18, 15366 Neuenhagen bei Berlin, Germany\nPrivacy questions: bilderwald@pluralog.de"
+  },
+  "tips": {
+    "de": [
+      "Spiel die ersten Male gemeinsam mit deinem Kind und benennt die Tiere laut.",
+      "Frag nach: „Hast du so ein Tier schon mal gesehen?“",
+      "Kinder- und Jugendärzte empfehlen für Kinder von 3 bis 6 Jahren höchstens 30 Minuten Bildschirmzeit an einzelnen Tagen und nur im Beisein von Erwachsenen.",
+      "Die Spielzeit-Begrenzung steht ab Werk auf 20 Minuten. Danach schlafen die Tiere ein. Du kannst sie hier im Elternbereich unter „Spielzeit“ ändern.",
+      "Nach dem Spielen raus in den Wald: Wer findet ein Tier aus der App?"
+    ],
+    "en": [
+      "Play together with your child the first few times and name the animals out loud.",
+      "Ask: “Have you ever seen an animal like this?”",
+      "Paediatricians recommend no more than 30 minutes of screen time on individual days for children aged 3 to 6, and only with an adult present.",
+      "The play-time limit is set to 20 minutes by default. After that, the animals fall asleep. You can change it here in the parents’ area under “Play time”.",
+      "After playing, head out into the forest: who can spot an animal from the app?"
+    ]
+  }
+}

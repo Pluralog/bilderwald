@@ -1,0 +1,582 @@
+{
+  "sourceLanguage" : "de",
+  "strings" : {
+    "%@ mal %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ times %2$@"
+          }
+        }
+      }
+    },
+    "%lld Karten" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld cards"
+          }
+        }
+      }
+    },
+    "%lld Minuten" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld minutes"
+          }
+        }
+      }
+    },
+    "%lld Minuten verlängern" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add %lld minutes"
+          }
+        }
+      }
+    },
+    "%lld Teile" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld pieces"
+          }
+        }
+      }
+    },
+    "Anderes Tier" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Other animal"
+          }
+        }
+      }
+    },
+    "Antippen, um mehr über das Tier zu hören" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap to hear more about the animal"
+          }
+        }
+      }
+    },
+    "App-Icon, Wortmarke und gezeichnete Waldszenen: eigene Gestaltung für Bilderwald." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App icon, word mark and drawn forest scenes: original artwork for Bilderwald."
+          }
+        }
+      }
+    },
+    "Bereich für Eltern" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Area for parents"
+          }
+        }
+      }
+    },
+    "Bild- und Tonnachweise" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Picture and sound credits"
+          }
+        }
+      }
+    },
+    "Bilderwald" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilderwald"
+          }
+        }
+      }
+    },
+    "Bitte tippe das Ergebnis ein:" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Please enter the result:"
+          }
+        }
+      }
+    },
+    "Datenschutz" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy"
+          }
+        }
+      }
+    },
+    "Deine tägliche Spielzeit ist jetzt vorbei." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your play time for today is over."
+          }
+        }
+      }
+    },
+    "Die Fotos stammen von Wikimedia Commons und stehen unter den genannten Creative-Commons-Lizenzen. Bearbeitungen von Fotos unter CC BY-SA stehen ebenfalls unter CC BY-SA." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The photos come from Wikimedia Commons and are available under the Creative Commons licenses listed. Edited versions of photos under CC BY-SA are also licensed under CC BY-SA."
+          }
+        }
+      }
+    },
+    "Die Sprecherstimme ist mit künstlicher Intelligenz erzeugt: Stimme „Tilly Bramble“ von ElevenLabs, erstellt mit Magnific. Die Texte wurden für Bilderwald geschrieben." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The narrator voice is generated with artificial intelligence: the voice “Tilly Bramble” by ElevenLabs, created with Magnific. The texts were written for Bilderwald."
+          }
+        }
+      }
+    },
+    "Die Tiere schlafen jetzt.\nNur der Waldkauz ist noch wach." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The animals are sleeping now.\nOnly the tawny owl is still awake."
+          }
+        }
+      }
+    },
+    "Dieser Bereich ist für Erwachsene." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This area is for adults."
+          }
+        }
+      }
+    },
+    "Eingabe: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Input: %@"
+          }
+        }
+      }
+    },
+    "Eltern" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parents"
+          }
+        }
+      }
+    },
+    "Fertig" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
+          }
+        }
+      }
+    },
+    "Foto: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photo: %@"
+          }
+        }
+      }
+    },
+    "Foto: %@ · %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Foto: %1$@ · %2$@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photo: %1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "Fotos: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos: %@"
+          }
+        }
+      }
+    },
+    "Für Eltern" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For Parents"
+          }
+        }
+      }
+    },
+    "Gestaltung" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Design"
+          }
+        }
+      }
+    },
+    "Gilt für Texte und Sprecherstimme." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applies to texts and the narrator voice."
+          }
+        }
+      }
+    },
+    "Gute Nacht, Wald!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Good night, forest!"
+          }
+        }
+      }
+    },
+    "Heute gespielt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Played today"
+          }
+        }
+      }
+    },
+    "Heutige Spielzeit zurücksetzen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset today's play time"
+          }
+        }
+      }
+    },
+    "Impressum" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Legal notice"
+          }
+        }
+      }
+    },
+    "Informationen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Information"
+          }
+        }
+      }
+    },
+    "Ist die Zeit um, wird es im Wald Nacht und die Tiere schlafen ein. Gezählt wird nur, solange die App geöffnet ist." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When the time is up, night falls in the forest and the animals go to sleep. Time only counts while the app is open."
+          }
+        }
+      }
+    },
+    "Kontakt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contact"
+          }
+        }
+      }
+    },
+    "Lizenz: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "License: %@"
+          }
+        }
+      }
+    },
+    "Löschen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete"
+          }
+        }
+      }
+    },
+    "Nach einem Puzzle hören die Kinder einen kurzen Satz zum Tier, beim Antippen des Fotos einen längeren Text. Im Aufdeckspiel wird der Name des Tieres genannt. Die Stimme ist KI-generiert." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After a puzzle, children hear a short sentence about the animal, and a longer text when they tap the photo. In the pairs game, the animal’s name is spoken. The voice is AI-generated."
+          }
+        }
+      }
+    },
+    "Noch einmal" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play again"
+          }
+        }
+      }
+    },
+    "Paare finden" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Find pairs"
+          }
+        }
+      }
+    },
+    "Puzzle" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Puzzle"
+          }
+        }
+      }
+    },
+    "Puzzle: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Puzzle: %@"
+          }
+        }
+      }
+    },
+    "Schließen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        }
+      }
+    },
+    "Spielzeit" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play time"
+          }
+        }
+      }
+    },
+    "Spielzeit pro Tag" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play time per day"
+          }
+        }
+      }
+    },
+    "Sprache" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Language"
+          }
+        }
+      }
+    },
+    "Sprecherstimme" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Narrator voice"
+          }
+        }
+      }
+    },
+    "Tiere vorlesen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read animals aloud"
+          }
+        }
+      }
+    },
+    "Tipps" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tips"
+          }
+        }
+      }
+    },
+    "Tipps fürs gemeinsame Spielen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tips for playing together"
+          }
+        }
+      }
+    },
+    "Verdeckte Karte" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face-down card"
+          }
+        }
+      }
+    },
+    "Version" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version"
+          }
+        }
+      }
+    },
+    "Wie auf dem Gerät" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Same as device"
+          }
+        }
+      }
+    },
+    "Zum Wald" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To the forest"
+          }
+        }
+      }
+    },
+    "Zurück zum Wald" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back to the forest"
+          }
+        }
+      }
+    },
+    "Änderung: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changes: %@"
+          }
+        }
+      }
+    },
+    "Über %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About %@"
+          }
+        }
+      }
+    },
+    "„%@“ auf Wikimedia Commons" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” on Wikimedia Commons"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

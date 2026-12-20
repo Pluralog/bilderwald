@@ -1,0 +1,256 @@
+{
+  "habitat": {
+    "de": "Wald",
+    "en": "Forest"
+  },
+  "animals": [
+    {
+      "id": "lynx",
+      "name": {
+        "de": "Luchs",
+        "en": "Lynx"
+      },
+      "scientificName": "Lynx lynx",
+      "sentence": {
+        "de": "Das ist ein junger Luchs. Ein Luchs ist eine große Wildkatze mit weichem, geflecktem Fell.",
+        "en": "This is a young lynx. A lynx is a big wild cat with soft, spotted fur."
+      },
+      "moreInfo": {
+        "de": "Wenn der Luchs groß ist, wachsen ihm lustige schwarze Haarpinsel an den Ohrenspitzen. Er lebt im Wald und kann ganz leise schleichen. Er sieht und hört so gut, dass er sogar im Dunkeln jagen kann.",
+        "en": "When the lynx is grown up, it has funny black tufts of hair on the tips of its ears. It lives in the forest and can creep along very quietly. It can see and hear so well that it can even hunt in the dark."
+      },
+      "photo": {
+        "file": "lynx.jpg",
+        "focusX": 0.45,
+        "focusY": 0.5,
+        "zoom": 1.0,
+        "title": "Lynx kitten.jpg",
+        "author": "Bernard Landgraf",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/legalcode",
+        "source": "https://commons.wikimedia.org/wiki/File:Lynx_kitten.jpg",
+        "changes": {
+          "de": "verkleinert und zugeschnitten",
+          "en": "resized and cropped"
+        }
+      }
+    },
+    {
+      "id": "red-deer",
+      "name": {
+        "de": "Rothirsch",
+        "en": "Red deer"
+      },
+      "scientificName": "Cervus elaphus",
+      "sentence": {
+        "de": "Das ist ein Rothirsch. Er trägt ein großes Geweih auf dem Kopf.",
+        "en": "This is a red deer. It has big antlers on its head."
+      },
+      "moreInfo": {
+        "de": "Nur die Männchen haben ein Geweih. Am Ende des Winters werfen sie es ab, und dann wächst ein neues. Im Herbst rufen die Hirsche ganz laut durch den Wald. Das nennt man Röhren.",
+        "en": "Only the males have antlers. At the end of winter they lose them, and new ones grow back. In autumn the stags call loudly through the forest. This is called roaring."
+      },
+      "photo": {
+        "file": "red-deer.jpg",
+        "focusX": 0.42,
+        "focusY": 0.7,
+        "zoom": 2.0,
+        "title": "Cervus elaphus Luc Viatour 1.jpg",
+        "author": "Luc Viatour (Lviatour)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/legalcode",
+        "source": "https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_1.jpg",
+        "changes": {
+          "de": "verkleinert und zugeschnitten",
+          "en": "resized and cropped"
+        }
+      }
+    },
+    {
+      "id": "crested-tit",
+      "name": {
+        "de": "Haubenmeise",
+        "en": "Crested tit"
+      },
+      "scientificName": "Lophophanes cristatus",
+      "sentence": {
+        "de": "Das ist eine Haubenmeise. Sie hat eine spitze Federhaube auf dem Kopf.",
+        "en": "This is a crested tit. It has a pointed crest of feathers on its head."
+      },
+      "moreInfo": {
+        "de": "Die Haubenmeise ist ein kleiner Vogel und wohnt am liebsten im Nadelwald. Sie sucht in den Zweigen nach Spinnen und kleinen Raupen. Ihr Nest baut sie in einer Baumhöhle.",
+        "en": "The crested tit is a small bird that likes to live in forests of pine and spruce trees. It searches the twigs for spiders and little caterpillars. It builds its nest in a hole in a tree."
+      },
+      "photo": {
+        "file": "crested-tit.jpg",
+        "focusX": 0.52,
+        "focusY": 0.5,
+        "zoom": 1.3,
+        "title": "084 Wild European crested tit at Parc naturel régional Jura vaudois Photo by Giles Laurent.jpg",
+        "author": "Giles Laurent, gileslaurent.com",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/legalcode",
+        "source": "https://commons.wikimedia.org/wiki/File:084_Wild_European_crested_tit_at_Parc_naturel_r%C3%A9gional_Jura_vaudois_Photo_by_Giles_Laurent.jpg",
+        "changes": {
+          "de": "verkleinert und zugeschnitten",
+          "en": "resized and cropped"
+        }
+      }
+    },
+    {
+      "id": "badger",
+      "name": {
+        "de": "Dachs",
+        "en": "Badger"
+      },
+      "scientificName": "Meles meles",
+      "sentence": {
+        "de": "Das ist ein Dachs. Er hat ein schwarz-weiß gestreiftes Gesicht.",
+        "en": "This is a badger. It has a black and white striped face."
+      },
+      "moreInfo": {
+        "de": "Der Dachs gräbt mit seinen starken Krallen eine große Wohnung unter der Erde. Sie heißt Dachsbau. Tagsüber schläft er darin, und nachts sucht er Regenwürmer, Käfer und Beeren.",
+        "en": "With its strong claws, the badger digs a big home under the ground. It is called a sett. The badger sleeps there during the day and looks for earthworms, beetles and berries at night."
+      },
+      "photo": {
+        "file": "badger.jpg",
+        "focusX": 0.56,
+        "focusY": 0.5,
+        "zoom": 1.0,
+        "title": "Meles meles (50208147127).jpg",
+        "author": "caroline legg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/legalcode",
+        "source": "https://commons.wikimedia.org/wiki/File:Meles_meles_(50208147127).jpg",
+        "changes": {
+          "de": "verkleinert und zugeschnitten",
+          "en": "resized and cropped"
+        }
+      }
+    },
+    {
+      "id": "great-spotted-woodpecker",
+      "name": {
+        "de": "Buntspecht",
+        "en": "Great spotted woodpecker"
+      },
+      "scientificName": "Dendrocopos major",
+      "sentence": {
+        "de": "Das ist ein Buntspecht. Er füttert gerade sein Junges.",
+        "en": "This is a great spotted woodpecker. It is feeding its chick."
+      },
+      "moreInfo": {
+        "de": "Der Buntspecht hackt mit seinem harten Schnabel Löcher in die Baumrinde. So findet er Käfer und andere kleine Tiere, und so baut er auch eine Höhle für sein Nest. Sein Klopfen hört man weit durch den Wald.",
+        "en": "The woodpecker pecks holes into tree bark with its hard beak. That is how it finds beetles and other little creatures, and how it makes a hole for its nest. You can hear its knocking far through the forest."
+      },
+      "photo": {
+        "file": "great-spotted-woodpecker.jpg",
+        "focusX": 0.5,
+        "focusY": 0.5,
+        "zoom": 1.4,
+        "title": "Buntspecht füttert Jungvogel.jpg",
+        "author": "Da Manne",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/legalcode",
+        "source": "https://commons.wikimedia.org/wiki/File:Buntspecht_f%C3%BCttert_Jungvogel.jpg",
+        "changes": {
+          "de": "verkleinert und zugeschnitten",
+          "en": "resized and cropped"
+        }
+      }
+    },
+    {
+      "id": "tawny-owl",
+      "name": {
+        "de": "Waldkauz",
+        "en": "Tawny owl"
+      },
+      "scientificName": "Strix aluco",
+      "sentence": {
+        "de": "Das ist ein Waldkauz. Er hat große, dunkle Augen.",
+        "en": "This is a tawny owl. It has big, dark eyes."
+      },
+      "moreInfo": {
+        "de": "Der Waldkauz ist eine Eule. Tagsüber schläft er gut versteckt, und nachts ist er unterwegs. Er fliegt so leise, dass man ihn gar nicht hört.",
+        "en": "During the day the tawny owl sleeps in a good hiding place, and at night it comes out. It flies so quietly that you can't hear it at all."
+      },
+      "photo": {
+        "file": "tawny-owl.jpg",
+        "focusX": 0.5,
+        "focusY": 0.45,
+        "zoom": 1.5,
+        "title": "Strix aluco, Neuss (DE) -- 2022 -- 0132.jpg",
+        "author": "Anil Öztas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/legalcode",
+        "source": "https://commons.wikimedia.org/wiki/File:Strix_aluco,_Neuss_(DE)_--_2022_--_0132.jpg",
+        "changes": {
+          "de": "verkleinert und zugeschnitten",
+          "en": "resized and cropped"
+        }
+      }
+    },
+    {
+      "id": "fire-salamander",
+      "name": {
+        "de": "Feuersalamander",
+        "en": "Fire salamander"
+      },
+      "scientificName": "Salamandra salamandra",
+      "sentence": {
+        "de": "Das ist ein Feuersalamander. Er ist schwarz und hat gelbe Flecken.",
+        "en": "This is a fire salamander. It is black with yellow spots."
+      },
+      "moreInfo": {
+        "de": "Der Feuersalamander wohnt in feuchten Wäldern in der Nähe von Bächen. Er kommt am liebsten heraus, wenn es regnet. Seine leuchtenden Farben sagen den anderen Tieren: Friss mich nicht!",
+        "en": "The fire salamander lives in damp forests near streams. It likes to come out when it rains. Its bright colours tell other animals: don't eat me!"
+      },
+      "photo": {
+        "file": "fire-salamander.jpg",
+        "focusX": 0.4,
+        "focusY": 0.5,
+        "zoom": 1.0,
+        "title": "Feuersalamander (Salamander salamandra), Rocherath, Ostbelgien (51256920647).jpg",
+        "author": "Frank Vassen",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/legalcode",
+        "source": "https://commons.wikimedia.org/wiki/File:Feuersalamander_(Salamander_salamandra),_Rocherath,_Ostbelgien_(51256920647).jpg",
+        "changes": {
+          "de": "verkleinert und zugeschnitten",
+          "en": "resized and cropped"
+        }
+      }
+    },
+    {
+      "id": "stag-beetle",
+      "name": {
+        "de": "Hirschkäfer",
+        "en": "Stag beetle"
+      },
+      "scientificName": "Lucanus cervus",
+      "sentence": {
+        "de": "Das ist ein Hirschkäfer. Seine Zangen sehen aus wie ein Geweih.",
+        "en": "This is a stag beetle. Its jaws look like antlers."
+      },
+      "moreInfo": {
+        "de": "Der Hirschkäfer ist einer der größten Käfer bei uns. Nur die Männchen haben die großen Zangen. Als Baby sieht der Hirschkäfer aus wie ein dicker weißer Wurm. So wohnt er viele Jahre lang in altem, weichem Holz, bevor er ein Käfer wird.",
+        "en": "The stag beetle is one of the biggest beetles in Europe. Only the males have the big jaws. When it is a baby, the stag beetle looks like a fat white worm. It lives like that in old, soft wood for many years before it turns into a beetle."
+      },
+      "photo": {
+        "file": "stag-beetle.jpg",
+        "focusX": 0.42,
+        "focusY": 0.45,
+        "zoom": 1.0,
+        "title": "Lucanus cervus male Saarland 22.jpg",
+        "author": "Orchi",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/legalcode",
+        "source": "https://commons.wikimedia.org/wiki/File:Lucanus_cervus_male_Saarland_22.jpg",
+        "changes": {
+          "de": "verkleinert und zugeschnitten",
+          "en": "resized and cropped"
+        }
+      }
+    }
+  ]
+}
