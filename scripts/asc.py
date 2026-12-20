@@ -30,6 +30,7 @@ _CONF = json.loads(_CONF_FILE.read_text()) if _CONF_FILE.exists() else {}
 KEY_ID = os.environ.get("ASC_KEY_ID", _CONF.get("key_id", ""))
 ISSUER = os.environ.get("ASC_ISSUER_ID", _CONF.get("issuer_id", ""))
 BUNDLE_ID = "de.pluralog.Bilderwald"
+COPYRIGHT = "2026 Jona Hölderle"
 # App Store locale → folder/file language. German is the primary language.
 LOCALES = {"de-DE": "de", "en-US": "en"}
 PRIMARY = "de-DE"
@@ -218,6 +219,9 @@ def cmd_appinfo():
     print(f"Age rating: {len(attrs)} answers, Kids category, age band 5 and under")
 
     v = editable_version(aid)
+    call("PATCH", f"/v1/appStoreVersions/{v['id']}", {"data": {"type": "appStoreVersions", "id": v["id"],
+         "attributes": {"copyright": COPYRIGHT}}})
+    print(f"Copyright: {COPYRIGHT}")
     contact = _CONF.get("review_contact")
     if not contact:
         raise SystemExit(f"review_contact missing in {_CONF_FILE}")
