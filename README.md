@@ -123,7 +123,16 @@ App Store Connect, first release:
    python3 scripts/asc.py pricing      # free, all countries
    scripts/store_screenshots.sh && python3 scripts/asc.py screenshots
    ```
-4. Upload a build: Xcode → Product → Archive → Distribute App → App Store Connect. When it has been processed,
+4. Upload a build (raise `CURRENT_PROJECT_VERSION` first; every upload needs a new build number), either in Xcode
+   (Product → Archive → Distribute App) or on the command line. The upload uses the Apple ID signed in to Xcode;
+   the team API key has no access to cloud-managed distribution certificates.
+   ```sh
+   xcodebuild -project Bilderwald.xcodeproj -scheme Bilderwald -destination 'generic/platform=iOS' \
+     -configuration Release -archivePath build/Bilderwald.xcarchive -allowProvisioningUpdates archive
+   xcodebuild -exportArchive -archivePath build/Bilderwald.xcarchive -exportOptionsPlist ExportOptions.plist \
+     -exportPath build/export -allowProvisioningUpdates      # uploads directly (destination = upload)
+   ```
+   When it has been processed,
    run `asc.py appinfo` again (attaches the build) and `asc.py testinfo` for TestFlight.
 5. Check everything in App Store Connect and submit for review by hand.
 
