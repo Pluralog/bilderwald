@@ -111,7 +111,8 @@ Before each release:
 
 App Store Connect, first release:
 
-1. Create the app by hand (the API cannot): bundle id `de.pluralog.Bilderwald`, name "Bilderwald",
+1. Register the bundle id with `python3 scripts/asc.py bundleid` (done for 1.0), then create the app by hand
+   (the API cannot): bundle id `de.pluralog.Bilderwald`, name "Bilderwald",
    primary language German, SKU e.g. `bilderwald`.
 2. App Privacy: "Data Not Collected" (by hand; the API does not cover it).
 3. Texts and settings via the API (key and review contact live in `~/.appstoreconnect`, never in this repo):

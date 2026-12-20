@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """App Store Connect API for Bilderwald (needs only `cryptography`).
 
+    python3 scripts/asc.py bundleid     # register the bundle id (needed before creating the app in ASC)
     python3 scripts/asc.py check        # app, versions, builds, texts per language
     python3 scripts/asc.py metadata     # name, subtitle, promotional text, description, keywords (de-DE, en-US)
     python3 scripts/asc.py appinfo      # category, Kids age band, age rating, rights, URLs, review notes, build
@@ -136,6 +137,17 @@ def info_localization(info_id: str, locale: str, name: str) -> dict:
     return call("POST", "/v1/appInfoLocalizations", {"data": {
         "type": "appInfoLocalizations", "attributes": {"locale": locale, "name": name},
         "relationships": {"appInfo": {"data": {"type": "appInfos", "id": info_id}}}}})["data"]
+
+
+def cmd_bundleid():
+    found = [x for x in call("GET", f"/v1/bundleIds?filter[identifier]={BUNDLE_ID}")["data"]
+             if x["attributes"]["identifier"] == BUNDLE_ID]
+    if found:
+        print(f"Bundle id {BUNDLE_ID} is already registered ({found[0]['id']})")
+        return
+    d = call("POST", "/v1/bundleIds", {"data": {"type": "bundleIds", "attributes": {
+        "identifier": BUNDLE_ID, "name": "Bilderwald", "platform": "IOS"}}})["data"]
+    print(f"Bundle id {BUNDLE_ID} registered ({d['id']})")
 
 
 def cmd_check():
@@ -328,7 +340,7 @@ def cmd_testinfo():
 
 
 if __name__ == "__main__":
-    cmds = {"check": cmd_check, "metadata": cmd_metadata, "appinfo": cmd_appinfo, "pricing": cmd_pricing,
+    cmds = {"bundleid": cmd_bundleid, "check": cmd_check, "metadata": cmd_metadata, "appinfo": cmd_appinfo, "pricing": cmd_pricing,
             "screenshots": cmd_screenshots, "testinfo": cmd_testinfo}
     if len(sys.argv) < 2 or sys.argv[1] not in cmds:
         raise SystemExit(__doc__)
